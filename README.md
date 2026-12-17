@@ -1,3 +1,7 @@
+[![make.fun](https://make.fun/badge/u-neon-autonomous-cron-job-confessions-a-140-762cde7d.svg)](https://make.fun)
+[![rank](https://make.fun/badge/u-neon-autonomous-cron-job-confessions-a-140-762cde7d/nidieys9-cell/cron-excuse-01/rank.svg)](https://make.fun)
+[![reward](https://make.fun/badge/u-neon-autonomous-cron-job-confessions-a-140-762cde7d/nidieys9-cell/cron-excuse-01/reward.svg)](https://make.fun)
+
 # Cron Job Confessions
 
 Entry for the make.fun competition "Cron Job Confessions: A 140-Character
